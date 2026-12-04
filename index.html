@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A tiny gift for 9elbi ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap');
+:root{--pink:#ffdce8;--pink2:#ffb8d0;--cream:#fffaf4;--ink:#6d4558;--purple:#e9ddff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 10% 10%,#ffe4ee 0,transparent 28%),radial-gradient(circle at 90% 80%,#e9ddff 0,transparent 30%);z-index:-1}
+main{max-width:760px;margin:auto;padding:22px 18px 70px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;letter-spacing:.08em}
+.logo{font-family:Pacifico,cursive;font-size:20px;letter-spacing:0}
+.pill{background:white;border:1px solid #f5d6e3;border-radius:99px;padding:8px 12px}
+.hero{text-align:center;padding:56px 10px 38px}
+.mascot{font-size:76px;display:inline-block;animation:bob 3s ease-in-out infinite;filter:drop-shadow(0 8px 8px #f4c8d8)}
+h1{font-family:Pacifico,cursive;font-weight:400;font-size:clamp(35px,8vw,58px);line-height:1.2;margin:16px 0;color:#bd668b}
+.hero p{font-size:16px;line-height:1.7;max-width:440px;margin:12px auto 24px}
+button{border:0;cursor:pointer;font:700 15px 'DM Sans',sans-serif;color:var(--ink);background:var(--pink);padding:14px 20px;border-radius:16px;box-shadow:0 5px 0 #efb8cc;transition:.18s transform,.18s box-shadow}
+button:hover{transform:translateY(-2px);box-shadow:0 7px 0 #efb8cc}
+button:active{transform:translateY(3px);box-shadow:0 2px 0 #efb8cc}
+section{margin:26px 0;background:#ffffffc9;border:1px solid #f5dce7;border-radius:25px;padding:24px;box-shadow:0 12px 35px #dca9bf20}
+h2{font-family:Pacifico,cursive;font-weight:400;font-size:27px;color:#bd668b;margin:0 0 8px}
+.sub{font-size:13px;line-height:1.6;margin:0 0 18px;color:#987487}
+.report{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.stat{background:#fff3f7;border-radius:17px;padding:15px;text-align:center}
+.stat .emoji{font-size:26px}.stat b{display:block;font-size:14px;margin:7px 0 3px}.stat span{font-size:13px;color:#a4778e}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}
+.flip{min-height:110px;background:#fff2f7;border:1px dashed #f0bfd2;border-radius:17px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;cursor:pointer;transition:.25s;line-height:1.45;font-weight:600;font-size:14px}
+.flip:hover{transform:rotate(-1deg) scale(1.02);background:#ffe5ef}
+.flip.revealed{background:#f1eaff;border-style:solid}
+.center{text-align:center}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0}
+.message{min-height:54px;margin:15px auto 0;max-width:440px;font-family:Pacifico,cursive;font-size:22px;color:#bd668b;line-height:1.5}
+.note{font-size:12px;color:#a98798;margin-top:18px}
+.footer{text-align:center;font-family:Pacifico,cursive;font-size:20px;color:#bd668b;padding:25px 0}
+.heart{position:fixed;pointer-events:none;animation:float 1.8s ease-out forwards;z-index:5;font-size:24px}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-10px) rotate(4deg)}}
+@keyframes float{to{transform:translateY(-140px) rotate(25deg);opacity:0}}
+@media(max-width:480px){section{padding:19px}.report,.cards{grid-template-columns:1fr 1fr}.hero{padding-top:40px}}
+</style>
+</head>
+<body>
+<main>
+<header class="top"><div class="logo">little love corner ♡</div><div class="pill">made for 9elbi 🎀</div></header>
+<div class="hero">
+<div class="mascot">🧸</div>
+<h1>HEY YOU, YES YOU!</h1>
+<p>I made you a tiny thing because…<br><b>well, you're my favorite human.</b><br>No occasion. Just you being you. ♡</p>
+<button onclick="gift()">Open your little gift 🎁</button>
+</div>
+
+<section id="report">
+<h2>📋 Official Girlfriend Report</h2><p class="sub">A very serious and definitely scientific evaluation.</p>
+<div class="report">
+<div class="stat"><div class="emoji">✨</div><b>Cuteness</b><span>100000/10</span></div>
+<div class="stat"><div class="emoji">🌙</div><b>Eye sparkle</b><span>Illegal levels</span></div>
+<div class="stat"><div class="emoji">💘</div><b>Heart thief skills</b><span>Wanted worldwide</span></div>
+<div class="stat"><div class="emoji">🧸</div><b>Official status</b><span>My 9elbi. That's it.</span></div>
+</div>
+<p class="center" style="margin:18px 0 0;font-weight:700">Verdict: sentenced to unlimited hugs. No appeal allowed.</p>
+</section>
+
+<section>
+<h2>💗 Things I adore about you</h2><p class="sub">Tap the little cards. I definitely don't have a favorite. (I do.)</p>
+<div class="cards">
+<div class="flip" onclick="reveal(this,'Your eyes. The stars and the moon got COMPETITION. 🌙✨')">Tap me ♡</div>
+<div class="flip" onclick="reveal(this,'Your laugh. Instant mood upgrade. Even my brain goes: hehe, her. 🥹')">Tap me ♡</div>
+<div class="flip" onclick="reveal(this,'The way you make even an ordinary day feel special. 💐')">Tap me ♡</div>
+<div class="flip" onclick="reveal(this,'You being you. No explanation needed. Just… YOU. 💞')">Tap me ♡</div>
+</div>
+</section>
+
+<section class="center">
+<h2>🫂 Need a hug?</h2><p class="sub">Choose your very important cuddle-related service.</p>
+<div class="actions">
+<button onclick="showMsg('hug')">I need a hug 🧸</button>
+<button onclick="showMsg('kiss')">I need a kiss 😚</button>
+<button onclick="showMsg('boop')">Boop me 👉👃</button>
+</div>
+<div class="message" id="comfort">Your virtual cuddle menu is ready ♡</div>
+</section>
+
+<section class="center">
+<h2>🎲 Random love generator</h2><p class="sub">Press for a completely random reminder that I adore you.</p>
+<button onclick="randomLove()">Tell me why ♡</button>
+<div class="message" id="random">*dramatic button anticipation*</div>
+</section>
+
+<section class="center" style="background:linear-gradient(135deg,#fff1f7,#f3ecff)">
+<h2>Okay, one last thing…</h2>
+<p style="line-height:1.8;margin:14px auto;max-width:450px">There was no birthday.<br>No anniversary.<br>No special reason at all.<br><br>I just thought about you and wanted to make you smile.<br><b>That's the reason. You're my reason to do random cute things. ♡</b></p>
+<button onclick="gift()">One more tiny surprise 💝</button>
+</section>
+<div class="footer">I love you, 9elbi. Now come here. ♡</div>
+</main>
+<script>
+const messages=[
+"Because your eyes are my favorite astronomical phenomenon. 🌌",
+"Because you're cute even when you're annoying. Especially then. 😌",
+"Because if you were a notification, I'd never mute you. 📱💗",
+"Because my heart has forgotten how to act normal around you. 🫠",
+"Because you're my favorite person to miss and my favorite person to love.",
+"Because you make me smile at my phone like an absolute idiot. 😭",
+"Because you're you. And that's my favorite thing. ♡",
+"Because I would choose your hand to hold. Every single time. 🤝",
+"Because your laugh deserves its own national holiday. 🎉",
+"Because I like you a ridiculous amount. Like… suspiciously much."
+];
+function reveal(el,msg){el.classList.add('revealed');el.textContent=msg;hearts(3)}
+function showMsg(type){let m={hug:"HUG DELIVERY!!! 🧸 *squeezes you until you giggle* No refunds. ♡",kiss:"MWAHHH 😚 That's one. The rest are payable in person.",boop:"boop! 👉👃 hehe. You're adorable, sorry not sorry."};document.getElementById('comfort').textContent=m[type];hearts(7)}
+function randomLove(){document.getElementById('random').textContent=messages[Math.floor(Math.random()*messages.length)];hearts(4)}
+function gift(){hearts(15);document.getElementById('comfort').textContent="SURPRISEEEE 💗 Sending you 1000 tiny hugs. Catch them!!";document.getElementById('comfort').scrollIntoView({behavior:'smooth',block:'center'})}
+function hearts(n){const arr=['💗','💕','💖','🌸','✨','🩷'];for(let i=0;i<n;i++){let e=document.createElement('span');e.className='heart';e.textContent=arr[Math.floor(Math.random()*arr.length)];e.style.left=(Math.random()*90+5)+'vw';e.style.top=(Math.random()*70+20)+'vh';e.style.animationDelay=(Math.random()*.4)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),2300)}}
+</script>
+</body>
+</html>
